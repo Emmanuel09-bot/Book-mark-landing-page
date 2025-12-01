@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url(../images/bg-intro-desktop.svg);
+    background-size: 650px;
+    background-repeat: no-repeat;
+    background-position: 700px -10px;
+    min-height: 100vh;
+}
+header {
+    position: fixed;
+    top: 0;
+    display: flex;
+    background-color: hsl(0, 100%, 100%);
+    width: 110%;
+    height: 60px;
+    padding-left: 80px;
+    z-index: 1;
+}
+.lo {
+    margin-left: 200px;
+    margin-top: 15px;
+    word-spacing: 30px;
+    color: hsl(233, 26%, 24%);
+}
+.gat {
+    margin-top: 15px;
+    margin-left: 70px;
+}
+.to {
+    width: 110px;
+    height: 33px;
+    background: linear-gradient(hsl(136, 64%, 51%),hsl(192, 69%, 51%));
+    border: 1px solid hsl(136, 64%, 51%) ;
+    margin-left: 320px;
+    margin-top: 10px;
+    border-radius: 15px;
+}
+.rem {
+    position: absolute;
+    top: 70px;
+    right: -80px;
+    overflow: hidden;
+}
+.gar {
+    margin-bottom: 60px;
+    margin-left: 70px;
+    margin-top: 120px;
+}
+.fast {
+    margin-top: 14px;
+}
+.rat {
+    margin-top: 15px;
+    height: 38px;
+    width: 120px;
+    border-radius: 15px;
+    background: linear-gradient(hsl(136, 64%, 51%),hsl(192, 69%, 51%));
+    border: 1px solid hsl(136, 64%, 51%) ;
+}
+.far {
+    margin-top: 280px;
+    margin-bottom: 50px;
+    background-color: hsl(220, 16%, 96%);
+    width: 110%;
+    height: 450px;
+    padding-left: 80px;
+}
+.doll {
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+.box{
+    display: flex;
+    flex-direction: row;
+} 
+.sad {
+    margin-top: 110px;
+}
+.car {
+    margin-top: 20px;
+    margin-bottom: -60px;
+}
